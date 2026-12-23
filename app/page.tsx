@@ -21,16 +21,16 @@ export default function Home() {
           <button className="bg-linear-to-r from-pink-500 via-red-500 to-orange-500 rounded-full py-2 px-4 text-white font-semibold">Restart Game</button>
         </div>
 
-        <div className="grid grid-cols-3 gap-14 place-items-center bg-white shadow-2xl rounded-2xl">
-          <div>🐰</div>
-          <div>🥕</div>
-          <div>🐰</div>
-          <div>4</div>
-          <div>🥕</div>
-          <div>🐰</div>
-          <div>7</div>
-          <div>🥕</div>
-          <div>9</div>
+        <div className="grid grid-cols-3 gap-y-1 gap-x-2 place-items-center bg-white shadow-2xl rounded-2xl p-4 max-w-74 mx-auto">
+          <div className="border-2 px-8 py-6 rounded-lg border-green-600 bg-green-50 hover:bg-green-200">🐰</div>
+          <div className="border-2 px-8 py-6 rounded-lg border-green-600 bg-green-50 hover:bg-green-200">🥕</div>
+          <div className="border-2 px-8 py-6 rounded-lg border-green-600 bg-green-50 hover:bg-green-200">🐰</div>
+          <div className="border-2 px-8 py-6 rounded-lg border-green-600 bg-green-50 hover:bg-green-200">🐰</div>
+          <div className="border-2 px-8 py-6 rounded-lg border-green-600 bg-green-50 hover:bg-green-200">🥕</div>
+          <div className="border-2 px-8 py-6 rounded-lg border-green-600 bg-green-50 hover:bg-green-200">🐰</div>
+          <div className="border-2 px-8 py-6 rounded-lg border-green-600 bg-green-50 hover:bg-green-200">🥕</div>
+          <div className="border-2 px-8 py-6 rounded-lg border-green-600 bg-green-50 hover:bg-green-200">🥕</div>
+          <div className="border-2 px-8 py-6 rounded-lg border-green-600 bg-green-50 hover:bg-green-200">🥕</div>
         </div>
       </main>
     </div>
