@@ -51,7 +51,7 @@ export default function Home() {
     setGiliranBunny(true);
   }
 
-  let status = `Giliran: ${giliranBunny ? "Bunny 🐰" : "Carrot 🥕"}`;
+  let status = `Next : ${giliranBunny ? "Bunny 🐰" : "Carrot 🥕"}`;
   if (pemenang)
     status = `Winner: ${pemenang === "🐰" ? "Bunny 🐰" : "Carrot 🥕"}`;
   if (seri) status = "Seri!";
